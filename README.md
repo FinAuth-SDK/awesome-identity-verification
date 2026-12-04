@@ -34,6 +34,8 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) — General-purpose OCR engine often used as a baseline for document text extraction.
 - [OpenSanctions yente](https://github.com/opensanctions/yente) — Self-hostable sanctions & PEP screening API over the OpenSanctions dataset.
 - [MRZ parsers](https://github.com/topics/mrz) — Libraries for reading the machine-readable zone on passports and ID cards.
+- [mrz-checkdigit](https://github.com/QuantumBreakz/mrz-checkdigit) — Python library that validates passport and ID card MRZ check digits (ICAO 9303 TD1, TD2, TD3) and repairs common OCR misreads.
+- [pk-cnic](https://github.com/QuantumBreakz/pk-cnic) — Python library that validates and normalises Pakistani CNIC numbers.
 
 ## Sanctions & AML Data
 
@@ -65,6 +67,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [Identity Verification API Guide](https://github.com/FinAuth-SDK/identity-verification-api-guide) — Developer patterns: hosted sessions, webhooks, QR hand-off, key security.
 - [FinAuth Use Cases](https://github.com/FinAuth-SDK/finauth-use-cases) — Real-world IDV scenarios from fintech onboarding to crypto compliance.
 - [Digital Onboarding Best Practices](https://github.com/FinAuth-SDK/digital-onboarding-best-practices) — Designing verification flows that convert.
+- [KYC and identity verification engineering](https://aliahmed.si/topics/kyc-identity-verification/) — Guides with tested code on MRZ check digits, NFC passport chips, face match thresholds, liveness testing and data retention.
 
 ---
 
