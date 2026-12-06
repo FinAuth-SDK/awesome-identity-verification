@@ -28,6 +28,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [Kausate](https://kausate.com) — Real-time KYB API connected to official company registers with global coverage, with reports, shareholders/UBO, financials, original filings, and webhooks. [Docs](https://docs.kausate.com).
 - [Ondato](https://ondato.com) — KYC/KYB suite popular with European financial institutions.
 - [Stripe Identity](https://stripe.com/identity) — Lightweight IDV for businesses already on Stripe.
+- [secuveri](https://secuveri.com) — Swiss identity and age verification API: ID document and NFC chip checks, liveness, face match, AML screening, EU data hosting.
 
 ## Open-Source Tools
 
