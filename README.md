@@ -45,6 +45,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [EU Sanctions Map](https://www.sanctionsmap.eu) — Official overview of EU restrictive measures.
 - [UN Security Council Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) — UN sanctions designations.
 - [FATF](https://www.fatf-gafi.org) — Intergovernmental standard-setter for AML/CFT; publishes the 40 Recommendations and high-risk jurisdiction lists.
+- [XMRList OFAC Crypto Addresses](https://xmrlist.com/tools/aml-check/sanctioned) — Cryptocurrency addresses on the US Treasury OFAC SDN list grouped by blockchain (Bitcoin, Ethereum, USDT, TRON, Monero and others), refreshed daily, with a free address lookup.
 
 ## Standards & Testing
 
