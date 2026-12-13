@@ -28,6 +28,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [Kausate](https://kausate.com) — Real-time KYB API connected to official company registers with global coverage, with reports, shareholders/UBO, financials, original filings, and webhooks. [Docs](https://docs.kausate.com).
 - [Ondato](https://ondato.com) — KYC/KYB suite popular with European financial institutions.
 - [Stripe Identity](https://stripe.com/identity) — Lightweight IDV for businesses already on Stripe.
+- [Proofile Business Due Diligence](https://proofile.ai/diligence) — Automated non-FCRA KYB, corporate registry, dissolved LLC, litigation, and counterparty public-records screening with free Risk Grade previews.
 
 ## Open-Source Tools
 
