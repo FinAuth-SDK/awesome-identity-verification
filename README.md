@@ -45,6 +45,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [EU Sanctions Map](https://www.sanctionsmap.eu) — Official overview of EU restrictive measures.
 - [UN Security Council Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) — UN sanctions designations.
 - [FATF](https://www.fatf-gafi.org) — Intergovernmental standard-setter for AML/CFT; publishes the 40 Recommendations and high-risk jurisdiction lists.
+- [Data and APIs Sanctions Screening](https://dataandapis.com/apis/sanctions) — REST API that screens names against the OFAC, UN, EU and UK sanctions lists and politically exposed persons (PEPs), with fuzzy matching.
 
 ## Standards & Testing
 
