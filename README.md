@@ -28,6 +28,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [Kausate](https://kausate.com) — Real-time KYB API connected to official company registers with global coverage, with reports, shareholders/UBO, financials, original filings, and webhooks. [Docs](https://docs.kausate.com).
 - [Ondato](https://ondato.com) — KYC/KYB suite popular with European financial institutions.
 - [Stripe Identity](https://stripe.com/identity) — Lightweight IDV for businesses already on Stripe.
+- [Studid](https://studid.io) — Academic affiliation verification: the user signs in with their own university login (SAML, eduGAIN) and the API returns the institution and role (student, staff, faculty), without document uploads. Free REST API. [Docs](https://studid.io/docs).
 
 ## Open-Source Tools
 
