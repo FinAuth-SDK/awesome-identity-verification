@@ -37,6 +37,7 @@ Hosted APIs and SDKs for document verification, biometrics, and compliance scree
 - [MRZ parsers](https://github.com/topics/mrz) — Libraries for reading the machine-readable zone on passports and ID cards.
 - [mrz-checkdigit](https://github.com/QuantumBreakz/mrz-checkdigit) — Python library that validates passport and ID card MRZ check digits (ICAO 9303 TD1, TD2, TD3) and repairs common OCR misreads.
 - [pk-cnic](https://github.com/QuantumBreakz/pk-cnic) — Python library that validates and normalises Pakistani CNIC numbers.
+- [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) — Generates synthetic identity and financial test data (MRZ, national IDs, IBAN, checksum-valid card numbers) for testing KYC and verification pipelines without using real PII.
 
 ## Sanctions & AML Data
 
